@@ -48,7 +48,7 @@ parameter_overrides = [
 stack_name = "care-giver-notification-orchestrator-dev"
 parameter_overrides=[
     "Env=dev",
-    "ScheduleExpression=cron(0 1 * * ? *)"
+    "ScheduleExpression=\"cron(0 1 * * ? *)\""
 ]
 
 [dev.build.parameters]
@@ -74,7 +74,7 @@ watch = true
 stack_name = "care-giver-notification-orchestrator-prod"
 parameter_overrides=[
     "Env=prod",
-    "ScheduleExpression=cron(0 3 * * ? *)"
+    "ScheduleExpression=\"cron(0 3 * * ? *)\""
 ]
 
 [prod.build.parameters]
